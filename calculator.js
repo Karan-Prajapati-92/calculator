@@ -4,7 +4,7 @@ let box1 = document.querySelector(".box-1");
 let container = document.querySelector(".container");
 let btn =document.querySelector(".btn");
 
-let isFirstColor = true; // Pehle click ka flag
+
 
 const values = ["C",
     "1", "2", "3", "+",
@@ -21,22 +21,23 @@ box.forEach((box, index) => {
         let value = box.innerHTML;
 
         if (value === "=") {
-            Perform();  // If = is pressed, calculate
+            Perform();  
         } else if (value === "C") {
             box1.innerText = "";
         }
         else {
-            box1.innerText += value;  // Add value to display
+            box1.innerText += value; 
         }
     });
 });
 
-// Function to calculate result
+
 const Perform = () => {
     try {
-        let result = eval(box1.innerText);  // Calculate string expression
-        box1.innerText = result;            // Show result
+        let result = eval(box1.innerText); 
+        box1.innerText = result;           
     } catch (error) {
         box1.innerText = "Error";           // If invalid expression
     }
 };
+
