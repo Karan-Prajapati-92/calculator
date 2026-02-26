@@ -37,7 +37,8 @@ const Perform = () => {
         let result = eval(box1.innerText); 
         box1.innerText = result;           
     } catch (error) {
-        box1.innerText = "Error";           // If invalid expression
+        box1.innerText = "Error";           
     }
 };
+
 
